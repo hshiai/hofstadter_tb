@@ -3,7 +3,7 @@
 A compact Python implementation for zero-field and Hofstadter-band calculations
 of general two-dimensional multi-orbital tight-binding models. The magnetic
 Hamiltonian uses the analytic oblique-gauge expression developed in the
-companion work.
+companion work ([arXiv:2609.05646](https://arxiv.org/abs/2609.05646)).
 
 ## Features
 
@@ -375,3 +375,34 @@ blue corresponding to a larger gap.
 - Output directories are created automatically.
 
 All energies are expressed in the same units as the hopping amplitudes.
+
+## License
+
+The original code and associated documentation are licensed under the
+[MIT License](LICENSE).
+
+Copyright (c) 2026 hofstadter_tb contributors.
+
+## Citation
+
+If you use this code in your research, please cite the companion paper:
+
+Hao Shi, Tianyu Qiao, Wangqian Miao, Jin-Tao Jin, Quansheng Wu, and Xi Dai,
+*Gauge-covariant magnetic Bloch sums for general multiorbital Hofstadter models*,
+[arXiv:2609.05646](https://arxiv.org/abs/2609.05646) (2026).
+
+```bibtex
+@misc{Shi2026,
+  title         = {Gauge-covariant magnetic Bloch sums for general multiorbital Hofstadter models},
+  author        = {Shi, Hao and Qiao, Tianyu and Miao, Wangqian and Jin, Jin-Tao and Wu, Quansheng and Dai, Xi},
+  year          = {2026},
+  eprint        = {2609.05646},
+  archivePrefix = {arXiv},
+  primaryClass  = {cond-mat.mes-hall},
+  doi           = {10.48550/arXiv.2609.05646},
+  url           = {https://arxiv.org/abs/2609.05646}
+}
+```
+
+Citation is requested as scholarly acknowledgment, not as an additional
+condition of the MIT License.
